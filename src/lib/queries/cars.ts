@@ -120,7 +120,7 @@ export async function getDistinctMakes(): Promise<string[]> {
     .order("make");
 
   if (!data) return [];
-  return [...new Set(data.map((r) => r.make))];
+  return Array.from(new Set(data.map((r) => r.make)));
 }
 
 // ─── Get price range for filter slider ───────────────────────────────────────

@@ -1,0 +1,69 @@
+﻿  Γû▓ Next.js 14.2.5
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+node.exe : <w> [webpack.
+cache.PackFileCacheStrat
+egy] Serializing big 
+strings (215kiB) 
+impacts deserialization 
+performance (consider 
+using Buffer instead 
+and decode when needed)
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Users\ZOHEB 
+AHMED\AppData\Ro ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified: 
+(<w>     
+[webpack.ca...de when   
+  needed):String) [], R 
+   emoteException
+    + 
+FullyQualifiedErrorI    
+d : NativeCommandError
+ 
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/15) ...
+   Generating static pages (3/15) 
+   Generating static pages (7/15) 
+   Generating static pages (11/15) 
+ Γ£ô Generating static pages (15/15)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+Γöî Γùï /                                    6.67 kB         101 kB
+Γö£ Γùï /_not-found                          137 B          87.3 kB
+Γö£ ╞Æ /admin                               182 B          99.1 kB
+Γö£ ╞Æ /admin/cars                          2.88 kB         109 kB
+Γö£ ╞Æ /admin/cars/[id]/edit                138 B            97 kB
+Γö£ ╞Æ /admin/cars/new                      138 B            97 kB
+Γö£ ╞Æ /admin/enquiries                     2.54 kB         157 kB
+Γö£ ╞Æ /admin/login                         2.48 kB         150 kB
+Γö£ ╞Æ /api/admin/cars                      0 B                0 B
+Γö£ ╞Æ /api/admin/cars/[id]                 0 B                0 B
+Γö£ ╞Æ /api/admin/images                    0 B                0 B
+Γö£ ╞Æ /api/enquiries                       0 B                0 B
+Γö£ ╞Æ /cars                                3.35 kB         110 kB
+Γö£ ╞Æ /cars/[slug]                         4.25 kB         111 kB
+Γö£ Γùï /robots.txt                          0 B                0 B
+Γöö ╞Æ /sitemap.xml                         0 B                0 B
++ First Load JS shared by all            87.1 kB
+  Γö£ chunks/23-8242015b3e86aa1e.js        31.5 kB
+  Γö£ chunks/fd9d1056-91df8257a5da3c2c.js  53.6 kB
+  Γöö other shared chunks (total)          1.95 kB
+
+
+╞Æ Middleware                             79 kB
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

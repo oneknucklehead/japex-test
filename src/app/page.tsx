@@ -270,9 +270,9 @@ export default function HomePage() {
   return (
     <div className="bg-white font-['DM_Sans'] overflow-x-hidden">
       {/* ── Google Fonts ── */}
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=DM+Sans:wght@400;500;600;700&family=Bricolage+Grotesque:wght@400;600;700&family=Days+One&display=swap');
-      `}</style>
+      ` }} />
 
       {/* ════════════════════════════════════════════════
           NAVBAR
